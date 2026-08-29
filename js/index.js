@@ -478,317 +478,500 @@ $(document).ready(function () {
 });
 	
 });
-function CarlosLiborioGarcia() {
-    window.open("pases/CarlosLiborioGarcia.html", "_self");        
-}
-function MiguelAquinoReyna() {
-    window.open("pases/MiguelAquinoReyna.html", "_self");        
-}
-function JuanAntonioSalazarCardoza() {
-    window.open("pases/JuanAntonioSalazarCardoza.html", "_self");        
-}
-function AndreaMercadoGutierrez() {
-    window.open("pases/AndreaMercadoGutierrez.html", "_self");        
-}
-function DiegoUlisesAragonValdez() {
-    window.open("pases/DiegoUlisesAragonValdez.html", "_self");        
-}
-function RenataShessidMartinezHerrera() {
-    window.open("pases/RenataShessidMartinezHerrera.html", "_self");        
-}
-function HectorChaconSoto() {
-    window.open("pases/HectorChaconSoto.html", "_self");        
-}
-function ValeriaChaviraSariñana() {
-    window.open("pases/ValeriaChaviraSariñana.html", "_self");        
-}
-function OliverHumbertoGonzalezAleman() {
-    window.open("pases/OliverHumbertoGonzalezAleman.html", "_self");        
-}
-
-function DiegoRochaOrtega() {
-    window.open("pases/DiegoRochaOrtega.html", "_self");        
-}
-function MarianaIdalyRamirezDavila() {
-    window.open("pases/MarianaIdalyRamirezDavila.html", "_self");        
-}
-/////////////////////////////////////////////////////////
-function AshleyIvoneFloresDominguez() {
-    window.open("pases/AshleyIvoneFloresDominguez.html", "_self");        
-}
-function CamiladelaTrinidadTorres() {
-    window.open("pases/CamiladelaTrinidadTorres.html", "_self");        
-}
-function KarolOrtaMorales() {
-    window.open("pases/KarolOrtaMorales.html", "_self");        
-}
-function SantiagoJavierAyalaPadilla() {
-    window.open("pases/SantiagoJavierAyalaPadilla.html", "_self");        
-}
-function AndreaPaolaSalazarOrtiz() {
-    window.open("pases/AndreaPaolaSalazarOrtiz.html", "_self");        
-}
-function FernandaMichelMataCano() {
-    window.open("pases/FernandaMichelMataCano.html", "_self");        
-}
-function ValdezRodriguez() {
-    window.open("pases/ValdezRodriguez.html", "_self");        
-}
-
-function PaolaReyesLuna() {
-    window.open("pases/PaolaReyesLuna.html", "_self");        
-}
-function CarlosJesusMendozaDominguez() {
-    window.open("pases/CarlosJesusMendozaDominguez.html", "_self");        
-}
-function LandyDenisseCorralBarraza() {
-    window.open("pases/LandyDenisseCorralBarraza.html", "_self");        
-}
-function FridaSalazarCenteno() {
-    window.open("pases/FridaSalazarCenteno.html", "_self");        
-}
-//////////////////////////////////////////////////////////7
-function AnaPaulinaCorralRosales() {
-    window.open("pases/AnaPaulinaCorralRosales.html", "_self");        
-}
-function AlannaElizabethBurciagaYañez() {
-    window.open("pases/AlannaElizabethBurciagaYañez.html", "_self");        
-}
-function FridaJasselCarvajalCamacho() {
-    window.open("pases/FridaJasselCarvajalCamacho.html", "_self");        
-}
-function YulisaDelgado() {
-    window.open("pases/YulisaDelgado.html", "_self");        
-}
-function JonathanPineda() {
-    window.open("pases/JonathanPineda.html", "_self");        
-}
-
-function DanielaDelgado() {
-    window.open("pases/DanielaDelgado.html", "_self");        
-}
-function VictoriaVazquezCalzada() {
-    window.open("pases/VictoriaVazquezCalzada.html", "_self");        
-}
-function JorgeAntonioAlvaradoGomez() {
-    window.open("pases/JorgeAntonioAlvaradoGomez.html", "_self");        
-}
-function AnaPaolaUrrutiaSoto() {
-    window.open("pases/AnaPaolaUrrutiaSoto.html", "_self");        
-}
-function SaenzHernandez() {
-     window.open("pases/SaenzHernandez.html", "_self");          
-}
-function ZulmaDiaz() {
-    window.open("pases/ZulmaDiaz.html", "_self");   
-}
-//////////////////////////////////////////////////////////////
-function SamanthaZaldivar() {
-    window.open("pases/SamanthaZaldivar.html", "_self");        
-}
-function EstradaCaldera() {
-    window.open("pases/EstradaCaldera.html", "_self");        
-}
-function SalazarHernandez() {
-    window.open("pases/SalazarHernandez.html", "_self");        
-}
-function MartinezSalazar() {
-    window.open("pases/MartinezSalazar.html", "_self");        
-}
-function JoseLuisVigueras() {
-    window.open("pases/JoseLuisVigueras.html", "_self");        
-}
-function GuadalupeDominguez() {
-    window.open("pases/GuadalupeDominguez.html", "_self");        
-}
 function inicio1() {
     window.open("pases/inicio1.html", "_self");        
 }
 function inicio2() {
     window.open("pases/inicio2.html", "_self");        
 }
-function GarciaLujan() {
-    window.open("pases/GarciaLujan.html", "_self");        
+function inicio3() {
+    window.open("pases/inicio3.html", "_self");        
+}
+function inicio4() {
+    window.open("pases/inicio4.html", "_self");        
+}
+function inicio5() {
+    window.open("pases/inicio5.html", "_self");        
+}
+function inicio6() {
+    window.open("pases/inicio6.html", "_self");        
+}
+function inicio7() {
+    window.open("pases/inicio7.html", "_self");        
+}
+function inicio8() {
+    window.open("pases/inicio8.html", "_self");        
+}
+function inicio9() {
+    window.open("pases/inicio9.html", "_self");        
 }
 
-function LunaArrieta() {
-    window.open("pases/LunaArrieta.html", "_self");        
+function inicio10() {
+    window.open("pases/inicio10.html", "_self");        
 }
-function CasasArrieta() {
-    window.open("pases/CasasArrieta.html", "_self");        
+function inicio11() {
+    window.open("pases/inicio11.html", "_self");        
+}
+/////////////////////////////////////////////////////////
+function inicio12() {
+    window.open("pases/inicio12.html", "_self");        
+}
+function inicio13() {
+    window.open("pases/inicio13.html", "_self");        
+}
+function inicio14() {
+    window.open("pases/inicio14.html", "_self");        
+}
+function inicio15() {
+    window.open("pases/inicio15.html", "_self");        
+}
+function inicio16() {
+    window.open("pases/inicio16.html", "_self");        
+}
+function inicio17() {
+    window.open("pases/inicio17.html", "_self");        
+}
+function inicio18() {
+    window.open("pases/inicio18.html", "_self");        
+}
+
+function inicio19() {
+    window.open("pases/inicio19.html", "_self");        
+}
+function inicio20() {
+    window.open("pases/inicio20.html", "_self");        
+}
+function inicio21() {
+    window.open("pases/inicio21.html", "_self");        
+}
+function inicio22() {
+    window.open("pases/inicio22.html", "_self");        
+}
+//////////////////////////////////////////////////////////7
+function inicio23() {
+    window.open("pases/inicio23.html", "_self");        
+}
+function inicio24() {
+    window.open("pases/inicio24.html", "_self");        
+}
+function inicio25() {
+    window.open("pases/inicio25.html", "_self");        
+}
+function inicio26() {
+    window.open("pases/inicio26.html", "_self");        
+}
+function inicio27() {
+    window.open("pases/inicio27.html", "_self");        
+}
+
+function inicio28() {
+    window.open("pases/inicio28.html", "_self");        
+}
+function inicio29() {
+    window.open("pases/inicio29.html", "_self");        
+}
+function inicio30() {
+    window.open("pases/inicio30.html", "_self");        
+}
+function inicio31() {
+    window.open("pases/inicio31.html", "_self");        
+}
+function inicio32() {
+     window.open("pases/inicio32.html", "_self");          
+}
+function inicio33() {
+    window.open("pases/inicio33.html", "_self");   
+}
+//////////////////////////////////////////////////////////////
+function inicio34() {
+    window.open("pases/inicio34.html", "_self");        
+}
+function inicio35() {
+    window.open("pases/inicio35.html", "_self");        
+}
+function inicio36() {
+    window.open("pases/inicio36.html", "_self");        
+}
+function inicio37() {
+    window.open("pases/inicio37.html", "_self");        
+}
+function inicio38() {
+    window.open("pases/inicio38.html", "_self");        
+}
+function inicio39() {
+    window.open("pases/inicio39.html", "_self");        
+}
+function inicio40() {
+    window.open("pases/inicio40.html", "_self");        
+}
+function inicio41() {
+    window.open("pases/inicio41.html", "_self");        
+}
+function inicio42() {
+    window.open("pases/inicio42.html", "_self");        
+}
+
+function inicio43() {
+    window.open("pases/inicio43.html", "_self");        
+}
+function inicio44() {
+    window.open("pases/inicio44.html", "_self");        
 }
 ////////////////////////////////////////////////////////////////////
-function ArrietaMolina() {
-    window.open("pases/ArrietaMolina.html", "_self");        
+function inicio45() {
+    window.open("pases/inicio45.html", "_self");        
 }
-function EvaHernandez() {
-    window.open("pases/EvaHernandez.html", "_self");        
+function inicio46() {
+    window.open("pases/inicio46.html", "_self");        
 }
-function ZamudioCital() {
-    window.open("pases/ZamudioCital.html", "_self");        
+function inicio47() {
+    window.open("pases/inicio47.html", "_self");        
 }
-function SanchezZamudio() {
-    window.open("pases/SanchezZamudio.html", "_self");        
+function inicio48() {
+    window.open("pases/inicio48.html", "_self");        
 }
-function ErnestoLavinZamudio() {
-    window.open("pases/ErnestoLavinZamudio.html", "_self");        
+function inicio49() {
+    window.open("pases/inicio49.html", "_self");        
 }
-function DiazZamudio() {
-    window.open("pases/DiazZamudio.html", "_self");        
+function inicio50() {
+    window.open("pases/inicio50.html", "_self");        
 }
-function MelendezZamudio() {
-    window.open("pases/MelendezZamudio.html", "_self");        
+function inicio51() {
+    window.open("pases/inicio51.html", "_self");        
 }
 
-function RodriguezZamudio () {
-    window.open("pases/RodriguezZamudio.html", "_self");        
+function inicio52() {
+    window.open("pases/inicio52.html", "_self");        
 }
-function MariaDeLaLuzZamudioHernandez() {
-    window.open("pases/MariaDeLaLuzZamudioHernandez.html", "_self");        
+function inicio53() {
+    window.open("pases/inicio53.html", "_self");        
 }
-function AguilarLuevanos() {
-    window.open("pases/AguilarLuevanos.html", "_self");        
+function inicio54() {
+    window.open("pases/inicio54.html", "_self");        
 }
-function VillaLuna() {
-    window.open("pases/VillaLuna.html", "_self");        
+function inicio55() {
+    window.open("pases/inicio55.html", "_self");        
 }
 ////////////////////////////////////////////////////////////////////////////
-function DeLaParraZamudio() {
-    window.open("pases/DeLaParraZamudio.html", "_self");        
+function inicio56() {
+    window.open("pases/inicio56.html", "_self");        
 }
-function CampaVillarreal() {
-    window.open("pases/CampaVillarreal.html", "_self");        
+function inicio57() {
+    window.open("pases/inicio57.html", "_self");        
 }
-function DeLaParraZamudio3() {
-    window.open("pases/DeLaParraZamudio3.html", "_self");        
+function inicio58() {
+    window.open("pases/inicio58.html", "_self");        
 }
-function DiazLanderos() {
-    window.open("pases/DiazLanderos.html", "_self");        
+function inicio59() {
+    window.open("pases/inicio59.html", "_self");        
 }
-function RosarioCalcaneoDeLeon() {
-    window.open("pases/RosarioCalcaneoDeLeon.html", "_self");        
-}
-
-function ArrietaRodriguez() {
-    window.open("pases/ArrietaRodriguez.html", "_self");        
-}
-function MariaNeliBrecedaPulgarin() {
-    window.open("pases/MariaNeliBrecedaPulgarin.html", "_self");        
-}
-function VargasTapia() {
-    window.open("pases/VargasTapia.html", "_self");        
+function inicio60() {
+    window.open("pases/inicio60.html", "_self");        
 }
 
-function Maestros() {
-    window.open("pases/Maestros.html", "_self");        
+function inicio61() {
+    window.open("pases/inicio61.html", "_self");        
 }
 
-function FridaSophiaGarciaAlvarez() {
-    window.open("pases/FridaSophiaGarciaAlvarez.html", "_self");        
+function inicio62() {
+    window.open("pases/inicio62.html", "_self");        
 }
 
-function sinNombre() {
+function inicio63() {
+    window.open("pases/inicio63.html", "_self");        
+}
+
+function inicio64() {
+    window.open("pases/inicio64.html", "_self");        
+}
+
+function inicio65() {
+    window.open("pases/inicio65.html", "_self");        
+}
+
+function inicio66() {
+    window.open("pases/inicio66.html", "_self");        
+}
+//////////////////////////////////////////////
+function inicio67() {
+    window.open("pases/inicio67.html", "_self");        
+}
+function inicio68() {
+    window.open("pases/inicio68.html", "_self");        
+}
+function inicio69() {
+    window.open("pases/inicio69.html", "_self");        
+}
+function inicio70() {
+    window.open("pases/inicio70.html", "_self");        
+}
+function inicio71() {
+    window.open("pases/inicio71.html", "_self");        
+}
+
+function inicio72() {
+    window.open("pases/inicio72.html", "_self");        
+}
+
+function inicio73() {
+    window.open("pases/inicio73.html", "_self");        
+}
+
+function inicio74() {
+    window.open("pases/inicio74.html", "_self");        
+}
+
+function inicio75() {
+    window.open("pases/inicio75.html", "_self");        
+}
+
+function inicio76() {
+    window.open("pases/inicio76.html", "_self");        
+}
+
+function inicio77() {
+    window.open("pases/inicio77.html", "_self");        
+}
+/////////////////////////////////////////////
+//////////////////////////////////////////////
+function inicio78() {
+    window.open("pases/inicio78.html", "_self");        
+}
+function inicio79() {
+    window.open("pases/inicio79.html", "_self");        
+}
+function inicio80() {
+    window.open("pases/inicio80.html", "_self");        
+}
+function inicio81() {
+    window.open("pases/inicio81.html", "_self");        
+}
+function inicio82() {
+    window.open("pases/inicio82.html", "_self");        
+}
+
+function inicio83() {
+    window.open("pases/inicio83.html", "_self");        
+}
+
+function inicio84() {
+    window.open("pases/inicio84.html", "_self");        
+}
+
+function inicio85() {
+    window.open("pases/inicio85.html", "_self");        
+}
+
+function inicio86() {
+    window.open("pases/inicio86.html", "_self");        
+}
+
+function inicio87() {
+    window.open("pases/inicio87.html", "_self");        
+}
+
+function inicio88() {
+    window.open("pases/inicio88.html", "_self");        
+}
+//////////////////////////////////////////////
+function inicio89() {
+    window.open("pases/inicio89.html", "_self");        
+}
+function inicio90() {
+    window.open("pases/inicio90.html", "_self");        
+}
+function inicio91() {
+    window.open("pases/inicio91.html", "_self");        
+}
+function inicio92() {
+    window.open("pases/inicio92.html", "_self");        
+}
+function inicio93() {
+    window.open("pases/inicio93.html", "_self");        
+}
+
+function inicio94() {
+    window.open("pases/inicio94.html", "_self");        
+}
+
+function inicio95() {
+    window.open("pases/inicio95.html", "_self");        
+}
+
+function inicio96() {
+    window.open("pases/inicio96.html", "_self");        
+}
+
+function inicio97() {
+    window.open("pases/inicio97.html", "_self");        
+}
+
+function inicio98() {
+    window.open("pases/inicio98.html", "_self");        
+}
+
+function inicio99() {
+    window.open("pases/inicio99.html", "_self");        
+}
+//////////////////////////////////////////////
+function inicio100() {
+    window.open("pases/inicio100.html", "_self");        
+}
+function inicio101() {
+    window.open("pases/inicio101.html", "_self");        
+}
+function inicio102() {
+    window.open("pases/inicio102.html", "_self");        
+}
+function inicio103() {
+    window.open("pases/inicio103.html", "_self");        
+}
+function inicio104() {
+    window.open("pases/inicio104.html", "_self");        
+}
+
+function inicio105() {
+    window.open("pases/inicio105.html", "_self");        
+}
+function inicio106() {
+    window.open("pases/inicio106.html", "_self");        
+}
+function inicio107() {
+    window.open("pases/inicio107.html", "_self");        
+}
+function inicio108() {
+    window.open("pases/inicio108.html", "_self");        
+}
+function inicio109() {
+    window.open("pases/inicio109.html", "_self");        
+}
+function inicio110() {
+    window.open("pases/inicio110.html", "_self");        
+}
+
+//////////////////////////////////////////////
+function inicio111() {
+    window.open("pases/inicio111.html", "_self");        
+}
+function inicio112() {
+    window.open("pases/inicio112.html", "_self");        
+}
+function inicio113() {
+    window.open("pases/inicio113.html", "_self");        
+}
+function inicio114() {
+    window.open("pases/inicio114.html", "_self");        
+}
+function inicio115() {
+    window.open("pases/inicio115.html", "_self");        
+}
+
+function inicio116() {
+    window.open("pases/inicio116.html", "_self");        
+}
+function inicio117() {
+    window.open("pases/inicio117.html", "_self");        
+}
+function inicio118() {
+    window.open("pases/inicio118.html", "_self");        
+}
+function inicio119() {
+    window.open("pases/inicio119.html", "_self");        
+}
+function inicio120() {
+    window.open("pases/inicio120.html", "_self");        
+}
+function inicio121() {
+    window.open("pases/inicio121.html", "_self");        
+}
+
+//////////////////////////////////////////////
+function inicio122() {
+    window.open("pases/inicio122.html", "_self");        
+}
+function inicio123() {
+    window.open("pases/inicio123.html", "_self");        
+}
+function inicio124() {
+    window.open("pases/inicio124.html", "_self");        
+}
+function inicio125() {
+    window.open("pases/inicio125.html", "_self");        
+}
+function inicio126() {
+    window.open("pases/inicio126.html", "_self");        
+}
+
+function inicio127() {
+    window.open("pases/inicio127.html", "_self");        
+}
+function inicio128() {
+    window.open("pases/inicio128.html", "_self");        
+}
+function inicio129() {
+    window.open("pases/inicio129.html", "_self");        
+}
+function inicio130() {
+    window.open("pases/inicio130.html", "_self");        
+}
+function inicio131() {
+    window.open("pases/inicio131.html", "_self");        
+}
+function inicio132() {
+    window.open("pases/inicio132.html", "_self");        
+}
+
+//////////////////////////////////////////////
+function inicio133() {
+    window.open("pases/inicio133.html", "_self");        
+}
+function inicio134() {
+    window.open("pases/inicio134.html", "_self");        
+}
+function inicio135() {
+    window.open("pases/inicio135.html", "_self");        
+}
+function inicio136() {
+    window.open("pases/inicio136.html", "_self");        
+}
+function inicio137() {
+    window.open("pases/inicio137.html", "_self");        
+}
+
+function inicio138() {
+    window.open("pases/inicio138.html", "_self");        
+}
+function inicio139() {
+    window.open("pases/inicio139.html", "_self");        
+}
+function inicio140() {
+    window.open("pases/inicio140.html", "_self");        
+}
+function inicio141() {
+    window.open("pases/inicio141.html", "_self");        
+}
+function inicio142() {
+    window.open("pases/inicio142.html", "_self");        
+}
+function inicio143() {
+    window.open("pases/inicio143.html", "_self");        
+}
+function inicio144() {
+    window.open("pases/inicio144.html", "_self");        
+}
+function Inicio() {
     window.open("inicio.html", "_self");        
 }
 
-////////////////////////////////////////
-function SofiaMenaGonzalezSaraviaConfirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1nuYOonfHkxLvEiUFbY5pWZgNsZchsP9VzYYA3_qfSVg/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia2Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1K3ctU2WIX7ELLPEeM6vsVdaYL_kGFoz7q5CxJBO2aRU/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia3Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1roZT4x4sApT6KC4dPZcV44cK8lt2eWcXtCfZJcR2Mm0/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia4Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1pPZ2HyRWUx-07qNfXuCOqhF6xT3RQNrrjZUoorDStVI/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia5Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/12POmCCN8bZyi8ZBwDqlklO3XqG2vKEKMfuMuT5doqrE/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia6Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1Tg1dFWwljsLwzn-w2vLiDeDe9v_skIsGjisZHbhMGYA/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia7Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1eDG8ObvV3YcbzlrUwRKnii7IdRbB76Tta0bpSUfRXoA/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia8Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1JH_bV3ekqgx3-TL0031PW2dzSstLRNOc8OkafXC6RXA/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia9Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1I2p8e2CuWeUQCxrVzamMTKZf8QUqOXDRD0nsxZOn1uw/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia10Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1BL5v17fdmlVA787cyUiLPDkEchPG9OwzYscjKqbJ-Q0/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia11Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1f_1KjgXsO2-zQ26uQuk-I69egGGDHkq8ayZgAECyMrM/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia12Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1vMFNqbmPHs_a28yGGWyXMje_5Zh_f-y4jRoORj8JFBE/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia13Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1ve6yqcAHIbUu9OQTHPsL4trafuR0Je9JuvvXYhq9bOQ/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia14Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1-AMPtdd7L03kOEHGSAxB13uqyARvZH1A1HPBHZhTxzw/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia15Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1O0X22g3jP9a3uBV2G3bNGT1rDetuaCFfejiEQUMhqvg/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia16Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1EbGzPQZOhu0vwbGCHz192DRtgOO5X_PmaHtMT-WQ4dw/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia17Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1Pnhc3zgxMAUNIDC0vsn8MoRjVR08LSTqNL0ZyiJNaIM/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia18Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1cZoeMWJ6SheH-NqqGbzo3X06xZ17a9yy5jjUYBMxaFY/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia19Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/13ggD0EqVP3CDWAML30IISMt1XTO8kQ7vjd-aJOHn4Ns/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia20Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1amVNWS6sAEaoeQ7k7YWrI9Yh-5xiXt9ZFsV4xjKtumg/edit?usp=drive_link", "_self");        
-}
-
-function SofiaMenaGonzalezSaravia21Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1oWBYKAuFH8BQGjq2uqpYgUBQA9jyeUPMA8I1j7nkH-E/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia22Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1-htMVPLlWBzRSBFPK1JbbhwUPRl_COIqrZB6-p488dI/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia23Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1wLNWx3z4GLC7C2OmqI2-Rba8YY-h70MF6QZXG_G9Sfw/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia24Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1MBNy-8u2La7dbNvVKiFsm3XCtIIMsP8-xI9pCTTsLUY/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia25Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1CXcjlNGuTvETEtZhKpSA05bPGGBVoDf1fJ1Z0AFBMDQ/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia26Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1XhGajuRF7sXZ0_M9yYNwvWNk4R8JnBkvEP1feW89zXw/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia27Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1_2FkdQs8f1nj5Av-9qbC2PJ4n5xZCoNwhviCv-ZLKhA/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia28Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1-Z-RTpt1uro2GREBkRC6MCByWGB72k33dM9Izt1kBJI/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia29Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1mYCNCreDOhVAxB8BvXoC1CynLZQvat1GCp9DMrsDCx8/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia30Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1Y-NNI2Qcl7vUw6ZcTknDhtilJywdIVs-YNGKVdQRfWA/edit?usp=drive_link", "_self");        
-}
-function SofiaMenaGonzalezSaravia31Confirmaciones() {
-    window.open("https://docs.google.com/spreadsheets/d/1o-Okd2CRZT0m4LohrkupB1N4m_WVLCw5xW3Kr8bWXxY/edit?usp=drive_link", "_self");        
+function confirmaciones() {
+    window.open("https://docs.google.com/spreadsheets/d/1DwonTNZ7mj04SVXI65jjsrxDOtTNxJ3pchBUg2xeu00/edit?usp=drive_link", "_self");        
 }
 
 
- function copiarCarlosLiborioGarcia(){
+
+
+
+ function copiarinicio1(){
   var origen = document.getElementById('target1');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -802,7 +985,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarMiguelAquinoReyna(){
+ function copiarinicio2(){
   var origen = document.getElementById('target2');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -816,7 +999,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarJuanAntonioSalazarCardoza(){
+ function copiarinicio3(){
   var origen = document.getElementById('target3');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -830,7 +1013,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAndreaMercadoGutierrez(){
+ function copiarinicio4(){
   var origen = document.getElementById('target4');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -844,7 +1027,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDiegoUlisesAragonValdez(){
+ function copiarinicio5(){
   var origen = document.getElementById('target5');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -858,7 +1041,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarRenataShessidMartinezHerrera(){
+ function copiarinicio6(){
   var origen = document.getElementById('target6');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -872,7 +1055,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarHectorChaconSoto(){
+ function copiarinicio7(){
   var origen = document.getElementById('target7');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -886,7 +1069,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarValeriaChaviraSariñana(){
+ function copiarinicio8(){
   var origen = document.getElementById('target8');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -900,7 +1083,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarOliverHumbertoGonzalezAleman(){
+ function copiarinicio9(){
   var origen = document.getElementById('target9');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -915,7 +1098,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   document.execCommand('paste');
 }
 
- function copiarDiegoRochaOrtega(){
+ function copiarinicio10(){
   var origen = document.getElementById('target10');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -929,7 +1112,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarMarianaIdalyRamirezDavila(){
+ function copiarinicio11(){
   var origen = document.getElementById('target11');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -943,7 +1126,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAshleyIvoneFloresDominguez(){
+ function copiarinicio12(){
   var origen = document.getElementById('target12');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -957,7 +1140,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarCamiladelaTrinidadTorres(){
+ function copiarinicio13(){
   var origen = document.getElementById('target13');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -971,7 +1154,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarKarolOrtaMorales(){
+ function copiarinicio14(){
   var origen = document.getElementById('target14');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -985,7 +1168,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarSantiagoJavierAyalaPadilla(){
+ function copiarinicio15(){
   var origen = document.getElementById('target15');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -999,7 +1182,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAndreaPaolaSalazarOrtiz(){
+ function copiarinicio16(){
   var origen = document.getElementById('target16');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1013,7 +1196,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarFernandaMichelMataCano(){
+ function copiarinicio17(){
   var origen = document.getElementById('target17');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1027,7 +1210,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
   destino.focus();
   document.execCommand('paste');
 }
- function copiarValdezRodriguez(){
+ function copiarinicio18(){
   var origen = document.getElementById('target18');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1043,7 +1226,7 @@ function SofiaMenaGonzalezSaravia31Confirmaciones() {
 }
 
 
-function copiarPaolaReyesLuna(){
+function copiarinicio19(){
   var origen = document.getElementById('target19');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1057,7 +1240,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarCarlosJesusMendozaDominguez(){
+ function copiarinicio20(){
   var origen = document.getElementById('target20');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1071,7 +1254,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarLandyDenisseCorralBarraza(){
+ function copiarinicio21(){
   var origen = document.getElementById('target21');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1085,7 +1268,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarFridaSalazarCenteno(){
+ function copiarinicio22(){
   var origen = document.getElementById('target22');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1099,7 +1282,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAnaPaulinaCorralRosales(){
+ function copiarinicio23(){
   var origen = document.getElementById('target23');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1113,7 +1296,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAlannaElizabethBurciagaYañez(){
+ function copiarinicio24(){
   var origen = document.getElementById('target24');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1127,7 +1310,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarFridaJasselCarvajalCamacho(){
+ function copiarinicio25(){
   var origen = document.getElementById('target25');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1141,7 +1324,7 @@ function copiarPaolaReyesLuna(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarYulisaDelgado(){
+ function copiarinicio26(){
   var origen = document.getElementById('target26');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1156,7 +1339,7 @@ function copiarPaolaReyesLuna(){
   document.execCommand('paste');
 }
 
-function copiarJonathanPineda(){
+function copiarinicio27(){
   var origen = document.getElementById('target27');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1170,7 +1353,7 @@ function copiarJonathanPineda(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDanielaDelgado(){
+ function copiarinicio28(){
   var origen = document.getElementById('target28');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1184,7 +1367,7 @@ function copiarJonathanPineda(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarVictoriaVazquezCalzada(){
+ function copiarinicio29(){
   var origen = document.getElementById('target29');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1198,7 +1381,7 @@ function copiarJonathanPineda(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarJorgeAntonioAlvaradoGomez(){
+ function copiarinicio30(){
   var origen = document.getElementById('target30');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1212,7 +1395,7 @@ function copiarJonathanPineda(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAnaPaolaUrrutiaSoto(){
+ function copiarinicio31(){
   var origen = document.getElementById('target31');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1227,7 +1410,7 @@ function copiarJonathanPineda(){
   document.execCommand('paste');
 }
 
- function copiarMaestros(){
+ function copiarinicio32(){
   var origen = document.getElementById('target32');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1241,7 +1424,7 @@ function copiarJonathanPineda(){
   destino.focus();
   document.execCommand('paste');
 }
-function copiarFridaSophiaGarciaAlvarez(){
+function copiarinicio33(){
   var origen = document.getElementById('target33');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1256,7 +1439,7 @@ function copiarFridaSophiaGarciaAlvarez(){
   document.execCommand('paste');
 }
 
-function copiarSamanthaZaldivar(){
+function copiarinicio34(){
   var origen = document.getElementById('target34');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1270,7 +1453,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarEstradaCaldera(){
+ function copiarinicio35(){
   var origen = document.getElementById('target35');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1284,7 +1467,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarSalazarHernandez(){
+ function copiarinicio36(){
   var origen = document.getElementById('target36');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1298,7 +1481,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarMartinezSalazar(){
+ function copiarinicio37(){
   var origen = document.getElementById('target37');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1312,7 +1495,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarJoseLuisVigueras(){
+ function copiarinicio38(){
   var origen = document.getElementById('target38');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1326,7 +1509,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarGuadalupeDominguez(){
+ function copiarinicio39(){
   var origen = document.getElementById('target39');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1340,7 +1523,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarinicio1(){
+ function copiarinicio40(){
   var origen = document.getElementById('target40');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1354,7 +1537,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarinicio2(){
+ function copiarinicio41(){
   var origen = document.getElementById('target41');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1368,7 +1551,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarGarciaLujan(){
+ function copiarinicio42(){
   var origen = document.getElementById('target42');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1383,7 +1566,7 @@ function copiarSamanthaZaldivar(){
   document.execCommand('paste');
 }
 
- function copiarLunaArrieta(){
+ function copiarinicio43(){
   var origen = document.getElementById('target43');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1397,7 +1580,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarCasasArrieta(){
+ function copiarinicio44(){
   var origen = document.getElementById('target44');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1411,7 +1594,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarArrietaMolina(){
+ function copiarinicio45(){
   var origen = document.getElementById('target45');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1425,7 +1608,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarEvaHernandez(){
+ function copiarinicio46(){
   var origen = document.getElementById('target46');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1439,7 +1622,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarZamudioCital(){
+ function copiarinicio47(){
   var origen = document.getElementById('target47');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1453,7 +1636,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarSanchezZamudio(){
+ function copiarinicio48(){
   var origen = document.getElementById('target48');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1467,7 +1650,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarErnestoLavinZamudio(){
+ function copiarinicio49(){
   var origen = document.getElementById('target49');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1481,7 +1664,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDiazZamudio(){
+ function copiarinicio50(){
   var origen = document.getElementById('target50');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1495,7 +1678,7 @@ function copiarSamanthaZaldivar(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarMelendezZamudio(){
+ function copiarinicio51(){
   var origen = document.getElementById('target51');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1511,7 +1694,7 @@ function copiarSamanthaZaldivar(){
 }
 
 
-function copiarRodriguezZamudio(){
+function copiarinicio52(){
   var origen = document.getElementById('target52');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1525,7 +1708,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarMariaDeLaLuzZamudioHernandez(){
+ function copiarinicio53(){
   var origen = document.getElementById('target53');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1539,7 +1722,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarAguilarLuevanos(){
+ function copiarinicio54(){
   var origen = document.getElementById('target54');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1553,7 +1736,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarVillaLuna(){
+ function copiarinicio55(){
   var origen = document.getElementById('target55');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1567,7 +1750,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDeLaParraZamudio(){
+ function copiarinicio56(){
   var origen = document.getElementById('target56');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1581,7 +1764,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarCampaVillarreal(){
+ function copiarinicio57(){
   var origen = document.getElementById('target57');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1595,7 +1778,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDeLaParraZamudio3(){
+ function copiarinicio58(){
   var origen = document.getElementById('target58');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1609,7 +1792,7 @@ function copiarRodriguezZamudio(){
   destino.focus();
   document.execCommand('paste');
 }
- function copiarDiazLanderos(){
+ function copiarinicio59(){
   var origen = document.getElementById('target59');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1624,7 +1807,7 @@ function copiarRodriguezZamudio(){
   document.execCommand('paste');
 }
 
-function copiarRosarioCalcaneoDeLeon(){
+function copiarinicio60(){
   var origen = document.getElementById('target60');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1639,7 +1822,7 @@ function copiarRosarioCalcaneoDeLeon(){
   document.execCommand('paste');
 }
 
-function copiarArrietaRodriguez(){
+function copiarinicio61(){
   var origen = document.getElementById('target62');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1653,7 +1836,7 @@ function copiarArrietaRodriguez(){
   destino.focus();
   document.execCommand('paste');
 }
-function copiarMariaNeliBrecedaPulgarin(){
+function copiarinicio62(){
   var origen = document.getElementById('target63');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1667,7 +1850,7 @@ function copiarMariaNeliBrecedaPulgarin(){
   destino.focus();
   document.execCommand('paste');
 }
-function copiarVargasTapia(){
+function copiarinicio63(){
   var origen = document.getElementById('target64');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
@@ -1682,8 +1865,198 @@ function copiarVargasTapia(){
   document.execCommand('paste');
 }
 
-function copiarsinNombre(){
-  var origen = document.getElementById('target61');
+function copiarinicio64(){
+  var origen = document.getElementById('target65');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio65(){
+  var origen = document.getElementById('target66');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio66(){
+  var origen = document.getElementById('target67');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+ function copiarinicio67(){
+  var origen = document.getElementById('target68');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio68(){
+  var origen = document.getElementById('target69');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio69(){
+  var origen = document.getElementById('target70');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio70(){
+  var origen = document.getElementById('target71');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio71(){
+  var origen = document.getElementById('target72');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio72(){
+  var origen = document.getElementById('target73');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio73(){
+  var origen = document.getElementById('target74');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio74(){
+  var origen = document.getElementById('target75');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio75(){
+  var origen = document.getElementById('target76');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio76(){
+  var origen = document.getElementById('target77');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio77(){
+  var origen = document.getElementById('target78');
   var destino = document.getElementById('target10');
   var copyFrom = document.createElement("textarea");
   copyFrom.textContent = origen.value;
@@ -1697,3 +2070,969 @@ function copiarsinNombre(){
   document.execCommand('paste');
 }
  
+ function copiarinicio78(){
+  var origen = document.getElementById('target79');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio79(){
+  var origen = document.getElementById('target80');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio80(){
+  var origen = document.getElementById('target81');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio81(){
+  var origen = document.getElementById('target82');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio82(){
+  var origen = document.getElementById('target83');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio83(){
+  var origen = document.getElementById('target84');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio84(){
+  var origen = document.getElementById('target85');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio85(){
+  var origen = document.getElementById('target86');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio86(){
+  var origen = document.getElementById('target87');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio87(){
+  var origen = document.getElementById('target88');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio88(){
+  var origen = document.getElementById('target89');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio89(){
+  var origen = document.getElementById('target90');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio90(){
+  var origen = document.getElementById('target91');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio91(){
+  var origen = document.getElementById('target92');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio92(){
+  var origen = document.getElementById('target93');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio93(){
+  var origen = document.getElementById('target94');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio94(){
+  var origen = document.getElementById('target95');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio95(){
+  var origen = document.getElementById('target96');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio96(){
+  var origen = document.getElementById('target97');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio97(){
+  var origen = document.getElementById('target98');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio98(){
+  var origen = document.getElementById('target99');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio99(){
+  var origen = document.getElementById('target100');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio100(){
+  var origen = document.getElementById('target101');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio101(){
+  var origen = document.getElementById('target102');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio102(){
+  var origen = document.getElementById('target103');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+ function copiarinicio103(){
+  var origen = document.getElementById('target104');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio104(){
+  var origen = document.getElementById('target105');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+
+function copiarinicio105(){
+  var origen = document.getElementById('target106');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio106(){
+  var origen = document.getElementById('target107');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio107(){
+  var origen = document.getElementById('target108');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio108(){
+  var origen = document.getElementById('target109');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio109(){
+  var origen = document.getElementById('target110');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio110(){
+  var origen = document.getElementById('target111');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio111(){
+  var origen = document.getElementById('target112');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio112(){
+  var origen = document.getElementById('target113');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio113(){
+  var origen = document.getElementById('target114');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio114(){
+  var origen = document.getElementById('target115');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio115(){
+  var origen = document.getElementById('target116');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio116(){
+  var origen = document.getElementById('target117');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio117(){
+  var origen = document.getElementById('target118');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio118(){
+  var origen = document.getElementById('target119');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio119(){
+  var origen = document.getElementById('target120');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio120(){
+  var origen = document.getElementById('target121');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio121(){
+  var origen = document.getElementById('target122');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio122(){
+  var origen = document.getElementById('target123');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio123(){
+  var origen = document.getElementById('target124');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio124(){
+  var origen = document.getElementById('target125');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio125(){
+  var origen = document.getElementById('target126');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio126(){
+  var origen = document.getElementById('target127');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio127(){
+  var origen = document.getElementById('target128');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio128(){
+  var origen = document.getElementById('target129');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio129(){
+  var origen = document.getElementById('target130');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio130(){
+  var origen = document.getElementById('target131');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio131(){
+  var origen = document.getElementById('target132');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio132(){
+  var origen = document.getElementById('target133');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio133(){
+  var origen = document.getElementById('target134');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio134(){
+  var origen = document.getElementById('target135');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio135(){
+  var origen = document.getElementById('target136');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio136(){
+  var origen = document.getElementById('target137');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio137(){
+  var origen = document.getElementById('target138');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio138(){
+  var origen = document.getElementById('target139');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio139(){
+  var origen = document.getElementById('target140');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio140(){
+  var origen = document.getElementById('target141');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio141(){
+  var origen = document.getElementById('target142');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio142(){
+  var origen = document.getElementById('target143');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio143(){
+  var origen = document.getElementById('target144');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarinicio144(){
+  var origen = document.getElementById('target145');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
+function copiarInicio(){
+  var origen = document.getElementById('target107');
+  var destino = document.getElementById('target10');
+  var copyFrom = document.createElement("textarea");
+  copyFrom.textContent = origen.value;
+  var body = document.getElementsByTagName('body')[0];
+  body.appendChild(copyFrom);
+  copyFrom.select();
+  document.execCommand('copy');
+  alert("Copiado al portapapeles!");
+  body.removeChild(copyFrom);
+  destino.focus();
+  document.execCommand('paste');
+}
