@@ -681,7 +681,7 @@ font-family: 'Open Sans', sans-serif;
 
   text-align: center;
  
- background-image: url(../img/portada2.png);
+ background-image: url(../img/portada2.webp);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   z-index: ;
@@ -1635,7 +1635,7 @@ audio::-webkit-media-controls-volume-slider {
 .inicialesFoto{
   color:#BFB291;
  height: 650px;
-  background-image: url(../img/portada2.png);
+  background-image: url(../img/portada2.webp);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   text-align: center;
@@ -2041,7 +2041,7 @@ letter-spacing: 4px;
 .inicialesFoto{
   color:#BFB291;
  height: 950px;
-  background-image: url(../img/portada2.png);
+  background-image: url(../img/portada2.webp);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   text-align: center;
