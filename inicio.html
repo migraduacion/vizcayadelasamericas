@@ -13,9 +13,9 @@
         <meta property="og:type" content="website"/>
         <meta property="og:title" content="¡MI GRADUACIÓN!"/>
         <meta property="og:description" content="Te invitamos a ser parte de este momento tan especial."/>
-        <meta property="og:url" content="https://migraduacion.github.io/colegiodelreal/inicio.html"/>
+        <meta property="og:url" content="https://migraduacion.github.io/vizcayadelasamericas/inicio.html"/>
         <meta property="article:modified_time" content="2023-02-19T17:24:46+00:00"/>
-        <meta property="og:image" content="https://migraduacion.github.io/colegiodelreal/img/30.jpg"/>
+        <meta property="og:image" content="https://migraduacion.github.io/vizcayadelasamericas/img/30.jpg"/>
         <meta property="og:image:width" content="1080"/>
         <meta property="og:image:height" content="1300"/>
         <meta property="og:image:type" content="image/jpeg"/>
@@ -26,49 +26,49 @@
       "@graph": [
           {
               "@type": "Organization",
-              "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html/#/schema/Organization/1",
+              "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/#/schema/Organization/1",
               "name": "¡MI GRADUACIÓN!",
-              "url": "https://migraduacion.github.io/colegiodelreal/inicio.html",
+              "url": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html",
               "sameAs": [
               ],
               "logo": {
                   "@type": "ImageObject",
-                  "@id": "https://migraduacion.github.io/colegiodelreal/img/30.jpg",
-                  "url": "https://migraduacion.github.io/colegiodelreal/img/30.jpg",
-                  "contentUrl": "https://migraduacion.github.io/colegiodelreal/img/30.jpg",
+                  "@id": "https://migraduacion.github.io/vizcayadelasamericas/img/30.jpg",
+                  "url": "https://migraduacion.github.io/vizcayadelasamericas/img/30.jpg",
+                  "contentUrl": "https://migraduacion.github.io/vizcayadelasamericas/img/30.jpg",
                   "width": 1080,
                   "height": 1300,
                   "caption": "Example Image"
               },
               "image": {
-                  "@id": "https://migraduacion.github.io/colegiodelreal/img/30.jpg"
+                  "@id": "https://migraduacion.github.io/vizcayadelasamericas/img/30.jpg"
               }
           },
           {
               "@type": "WebSite",
-              "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html/#/schema/WebSite/1",
-              "url": "https://migraduacion.github.io/colegiodelreal/inicio.html",
+              "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/#/schema/WebSite/1",
+              "url": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html",
               "name": "¡MI GRADUACIÓN!",
               "publisher": {
-                  "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html/#/schema/Organization/1"
+                  "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/#/schema/Organization/1"
               },
               "potentialAction": {
                   "@type": "SearchAction",
-                  "target": "https://migraduacion.github.io/colegiodelreal/inicio.html/?s={search_term_string}",
+                  "target": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/?s={search_term_string}",
                   "query-input": "required name=search_term_string"
               }
           },
           {
               "@type": "WebPage",
-              "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html",
-              "url": "https://migraduacion.github.io/colegiodelreal/inicio.html",
+              "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html",
+              "url": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html",
               "inLanguage": "es",
               "name": "Example Page",
               "isPartOf": {
-                  "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html/#/schema/WebSite/1"
+                  "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/#/schema/WebSite/1"
               },
               "about": {
-                  "@id": "https://migraduacion.github.io/colegiodelreal/inicio.html/#/schema/Organization/1"
+                  "@id": "https://migraduacion.github.io/vizcayadelasamericas/inicio.html/#/schema/Organization/1"
               },
               "datePublished": "2015-09-14T08:13:22+00:00",
               "dateModified": "2019-03-28T12:46:37+00:00",
@@ -78,8 +78,8 @@
   }
         </script>
 
-         <link rel="alternate" type="application/rss+xml" title=" &raquo; Feed" href="https://migraduacion.github.io/colegiodelreal/inicio.html/feed/"/>
-        <link rel="alternate" type="application/rss+xml" title=" &raquo; Feed de los comentarios" href="https://migraduacion.github.io/colegiodelreal/inicio.html/comments/feed/"/>
+         <link rel="alternate" type="application/rss+xml" title=" &raquo; Feed" href="https://migraduacion.github.io/vizcayadelasamericas/inicio.html/feed/"/>
+        <link rel="alternate" type="application/rss+xml" title=" &raquo; Feed de los comentarios" href="https://migraduacion.github.io/vizcayadelasamericas/inicio.html/comments/feed/"/>
 
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
     <link rel="stylesheet" href="css/demo003.css">
@@ -99,7 +99,19 @@
     <link rel="shortcut icon" href="../img/CODIGO LOGOTIPO.png"/>
 </head>
     <script>
-      
+        $(document).ready(function(){ 
+    $(window).scroll(function(){ 
+        if ($(this).scrollTop() > 100) { 
+            $('#scroll').fadeIn(); 
+        } else { 
+            $('#scroll').fadeOut(); 
+        } 
+    }); 
+    $('#scroll').click(function(){ 
+        $("html, body").animate({ scrollTop: 0 }, 600); 
+        return false; 
+    }); 
+});
 </script>
 
 <body translate="no"  style="background-color:#591b21; " >
@@ -310,7 +322,7 @@
     </div>-->
 
 
-<div class="container col-12 mb-0" style="background-color: #591b21"><br> 
+<div class="container col-12 mb-0" style="background-size: 100% 100% ;  background-image: url(img/fondo.png);"><br> 
 <div class="row justify-content-center " style="margin: 0 auto">  
         <h5 class='dondeyCuando col-12 col-lg-12 mt-5 mb-0 ml-1 text-center text-white' style="" >¿CUÁNDO?</h5> 
       
